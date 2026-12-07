@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.12](https://github.com/Jmainguy/ghReview/compare/v1.0.11...v1.0.12) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** use shared Go workflows v2.1.2 ([7f89a14](https://github.com/Jmainguy/ghReview/commit/7f89a144909472688aea71c9d13dfd44af98877e))
+
 ## [1.0.11](https://github.com/Jmainguy/ghReview/compare/v1.0.10...v1.0.11) (2026-12-07)
 
 

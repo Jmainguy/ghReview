@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.11](https://github.com/Jmainguy/ghReview/compare/v1.0.10...v1.0.11) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** migrate to go-github v93 and update Slack ([8e6def1](https://github.com/Jmainguy/ghReview/commit/8e6def1b1ded3b208645454ece8e6bac6cb356ad))
+* **deps:** update module github.com/google/go-github/v90 to v92 ([#137](https://github.com/Jmainguy/ghReview/issues/137)) ([ab34690](https://github.com/Jmainguy/ghReview/commit/ab346907e62f0551589b40c16874ee06f61a76bc))
+* **deps:** update module github.com/google/go-github/v92 to v93 ([#142](https://github.com/Jmainguy/ghReview/issues/142)) ([51a9619](https://github.com/Jmainguy/ghReview/commit/51a9619224d37af88e17a6c26d81d5415235c169))
+
 ## [1.0.10](https://github.com/Jmainguy/ghReview/compare/v1.0.9...v1.0.10) (2026-08-25)
 
 

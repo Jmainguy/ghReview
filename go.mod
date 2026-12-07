@@ -2,12 +2,11 @@ module github.com/jmainguy/ghReview
 
 go 1.26.0
 
-toolchain go1.27.1
+toolchain go1.27.4
 
 require (
-	github.com/google/go-github/v90 v90.0.0
 	github.com/google/go-github/v93 v93.0.0
-	github.com/slack-go/slack v0.29.0
+	github.com/slack-go/slack v0.36.0
 )
 
 require (

@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.13](https://github.com/Jmainguy/ghReview/compare/v1.0.12...v1.0.13) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh dependencies and release workflows ([23a8292](https://github.com/Jmainguy/ghReview/commit/23a8292961b47f0a4e5452f7f41073ee40cb002e))
+
 ## [1.0.12](https://github.com/Jmainguy/ghReview/compare/v1.0.11...v1.0.12) (2026-12-07)
 
 

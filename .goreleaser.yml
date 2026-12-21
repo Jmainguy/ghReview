@@ -53,10 +53,6 @@ kos:
     # Default: 'cgr.dev/chainguard/static'.
     # base_image: chainguard/wolfi-base
 
-    # Repository to push to.
-    #
-    # Default: '$KO_DOCKER_REPO'.
-    repository: "zot.soh.re"
 
     # Platforms to build and publish.
     #
@@ -104,6 +100,18 @@ kos:
       org.opencontainers.image.description: "a bot to track when a user is assigned a review in Github, and send them a message about it via slack"
       org.opencontainers.image.licenses: "GPL-2.0"
       
+    annotations:
+      org.opencontainers.image.created: "{{.Date}}"
+      org.opencontainers.image.title: "{{.ProjectName}}"
+      org.opencontainers.image.revision: "{{.FullCommit}}"
+      org.opencontainers.image.version: "{{.Version}}"
+      org.opencontainers.image.authors: "Jonathan Seth Mainguy <jon@soh.re>"
+      org.opencontainers.image.vendor: Jmainguy
+      org.opencontainers.image.url: "https://github.com/Jmainguy/ghReview"
+      org.opencontainers.image.source: "https://github.com/Jmainguy/ghReview"
+      org.opencontainers.image.description: "a bot to track when a user is assigned a review in Github, and send them a message about it via slack"
+      org.opencontainers.image.licenses: "GPL-2.0"
+
     # Bare uses a tag on the $KO_DOCKER_REPO without anything additional.
     bare: true
 

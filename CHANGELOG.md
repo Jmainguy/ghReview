@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.14](https://github.com/Jmainguy/ghReview/compare/v1.0.13...v1.0.14) (2026-12-21)
+
+
+### Bug Fixes
+
+* **release:** set project metadata on OCI manifests ([d618068](https://github.com/Jmainguy/ghReview/commit/d61806814137f51fd7cbe2cc6d5917cb5bb0b4aa))
+
 ## [1.0.13](https://github.com/Jmainguy/ghReview/compare/v1.0.12...v1.0.13) (2026-12-21)
 
 

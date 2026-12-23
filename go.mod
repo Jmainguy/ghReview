@@ -6,6 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/google/go-github/v93 v93.0.0
+	github.com/google/go-github/v94 v94.0.0
 	github.com/slack-go/slack v0.36.0
 )
 
